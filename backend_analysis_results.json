@@ -1,0 +1,43 @@
+{
+  "url": "https://26dc62f888a3.ngrok-free.app/",
+  "server_info": {
+    "access-control-allow-origin": "*",
+    "content-length": "2972",
+    "content-security-policy": "default-src 'self' https://cdn.ngrok.com 'unsafe-eval' 'unsafe-inline'; img-src data: w3.org/svg/2000",
+    "content-type": "text/html",
+    "referrer-policy": "no-referrer",
+    "x-content-type-options": "nosniff",
+    "date": "Thu, 07 Aug 2025 06:18:16 GMT"
+  },
+  "html_structure": {
+    "title": "No title",
+    "meta_tags": 5,
+    "script_tags": 1,
+    "link_tags": 10,
+    "form_tags": 0,
+    "total_elements": 21
+  },
+  "javascript_analysis": {
+    "inline_scripts": 0,
+    "external_scripts": 1,
+    "script_sources": [
+      "https://cdn.ngrok.com/static/js/error.js"
+    ],
+    "frameworks_detected": [],
+    "api_calls_detected": [],
+    "event_handlers": [],
+    "suspicious_patterns": []
+  },
+  "api_endpoints": [],
+  "security_features": {
+    "https": true,
+    "csp_header": true,
+    "xframe_options": false,
+    "csrf_tokens": 0,
+    "hsts": false
+  },
+  "backend_technologies": [],
+  "database_indicators": [],
+  "framework_detection": [],
+  "content_analysis": {}
+}
